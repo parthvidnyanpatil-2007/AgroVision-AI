@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg-blight" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2622" />
+      <stop offset="100%" stop-color="#0E3B2E" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="url(#bg-blight)" />
+  <path d="M130 282C132 162 216 78 352 74C346 212 262 286 130 282Z" fill="#10B981" />
+  <path d="M118 296C182 230 256 154 346 80" stroke="#0E3B2E" stroke-width="6" stroke-linecap="round" />
+  <circle cx="235" cy="188" r="24" fill="#92400E" fill-opacity="0.88" stroke="#FBBF24" stroke-width="3" />
+  <circle cx="235" cy="188" r="11" fill="#451A03" />
+  <circle cx="288" cy="138" r="18" fill="#92400E" fill-opacity="0.85" stroke="#FBBF24" stroke-width="2.5" />
+  <circle cx="288" cy="138" r="7" fill="#451A03" />
+  <circle cx="195" cy="236" r="14" fill="#92400E" fill-opacity="0.82" stroke="#FBBF24" stroke-width="2" />
+  <text x="24" y="332" fill="#F6F8F4" font-family="sans-serif" font-size="14" font-weight="600">Sample Illustration: Concentric Leaf Spot Pattern</text>
+</svg>

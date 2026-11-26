@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg-healthy" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E3B2E" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="leaf-healthy" x1="120" y1="70" x2="360" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A3E635" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="url(#bg-healthy)" />
+  <circle cx="380" cy="80" r="68" fill="#A3E635" fill-opacity="0.14" />
+  <path d="M135 280C135 160 215 78 352 74C348 210 264 285 135 280Z" fill="url(#leaf-healthy)" />
+  <path d="M120 296C180 232 254 156 346 80" stroke="#0E3B2E" stroke-width="6" stroke-linecap="round" />
+  <path d="M188 228L178 182M232 184L224 134M278 140L272 104M188 228L244 234M232 184L288 188" stroke="#0E3B2E" stroke-width="4" stroke-linecap="round" />
+  <text x="24" y="332" fill="#F6F8F4" font-family="sans-serif" font-size="14" font-weight="600">Sample Illustration: Healthy Foliage</text>
+</svg>

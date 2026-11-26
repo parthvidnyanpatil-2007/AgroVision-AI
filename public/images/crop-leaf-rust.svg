@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg-rust" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E3B2E" />
+      <stop offset="100%" stop-color="#14532D" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="url(#bg-rust)" />
+  <path d="M110 290C140 164 215 92 372 74C342 204 260 278 110 290Z" fill="#22C55E" fill-opacity="0.88" />
+  <path d="M104 294C184 226 266 150 366 78" stroke="#0E3B2E" stroke-width="5" stroke-linecap="round" />
+  <g fill="#B45309">
+    <ellipse cx="210" cy="210" rx="9" ry="5" transform="rotate(-35 210 210)" />
+    <ellipse cx="242" cy="175" rx="10" ry="5" transform="rotate(-35 242 175)" />
+    <ellipse cx="275" cy="154" rx="8" ry="4" transform="rotate(-35 275 154)" />
+    <ellipse cx="265" cy="196" rx="9" ry="5" transform="rotate(-35 265 196)" />
+    <ellipse cx="305" cy="126" rx="8" ry="4" transform="rotate(-35 305 126)" />
+    <ellipse cx="185" cy="238" rx="7" ry="4" transform="rotate(-35 185 238)" />
+  </g>
+  <text x="24" y="332" fill="#F6F8F4" font-family="sans-serif" font-size="14" font-weight="600">Sample Illustration: Foliar Rust Pattern</text>
+</svg>
